@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.3.14.0",
+    "AssemblyVersion": "3.3.15.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.14/Aethermate-3.3.14.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.14/Aethermate-3.3.14.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.15/Aethermate-3.3.15.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.15/Aethermate-3.3.15.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1795780131,
-    "Changelog": "以太同行 3.3.14 · 通讯贝创建提示\n\n创建通讯贝后显示清晰的成功提示；防止连续点击重复创建，创建失败时保留名称与成员选择。"
+    "LastUpdate": 1795944632,
+    "Changelog": "以太同行 3.3.15 · 回复标点修复\n\n修复回复中多出的半边括号，以及“。 。”被拆成独立消息的问题；完善括号和句尾标点规范，保留正常引用、括号与省略号。"
   }
 ]
