@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.3.15.0",
+    "AssemblyVersion": "3.3.16.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.15/Aethermate-3.3.15.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.15/Aethermate-3.3.15.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.16/Aethermate-3.3.16.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.16/Aethermate-3.3.16.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1795944632,
-    "Changelog": "以太同行 3.3.15 · 回复标点修复\n\n修复回复中多出的半边括号，以及“。 。”被拆成独立消息的问题；完善括号和句尾标点规范，保留正常引用、括号与省略号。"
+    "LastUpdate": 1796408315,
+    "Changelog": "以太同行 3.3.16 · 认证与回复修复\n\n设备认证改为21天，专属密钥固定复用；完善禁用和删除后的状态提示。修复部分模型英文构思外露，并保留正常英文对白与引用。账户页新增认证期限。"
   }
 ]
