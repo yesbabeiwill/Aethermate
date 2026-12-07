@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.4.1.0",
+    "AssemblyVersion": "3.4.2.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.1/Aethermate-3.4.1.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.1/Aethermate-3.4.1.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.2/Aethermate-3.4.2.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.2/Aethermate-3.4.2.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796675857,
-    "Changelog": "修复旧备份导入后仍显示空白的问题，支持逐段确认旧记录归属。\n保留原件与替换前备份，明确显示未导入原因；导入后定位对应会话。"
+    "LastUpdate": 1796683144,
+    "Changelog": "修复恢复旧记录后，空白界面覆盖已恢复聊天的问题；保留并可重新恢复已保存副本。\n修复散场回忆导致恢复请求被拒绝，明确显示资料恢复失败原因。\n完善通讯贝、临时见面恢复后的目录刷新和同步显示，保留其他人物的独立记录。"
   }
 ]
