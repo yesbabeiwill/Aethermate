@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.3.16.0",
+    "AssemblyVersion": "3.3.17.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.16/Aethermate-3.3.16.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.16/Aethermate-3.3.16.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.17/Aethermate-3.3.17.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.3.17/Aethermate-3.3.17.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796408315,
-    "Changelog": "以太同行 3.3.16 · 认证与回复修复\n\n设备认证改为21天，专属密钥固定复用；完善禁用和删除后的状态提示。修复部分模型英文构思外露，并保留正常英文对白与引用。账户页新增认证期限。"
+    "LastUpdate": 1796661758,
+    "Changelog": "修复切换玩家资料后会话与本地数据混用的问题。\n修复切换时未完成回复、昵称和草稿的归属，完善本地记录包校验。\n更新后请按页面提示确认旧记录归属，原记录保留。"
   }
 ]
