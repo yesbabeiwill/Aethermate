@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.4.4.0",
+    "AssemblyVersion": "3.4.5.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.4/Aethermate-3.4.4.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.4/Aethermate-3.4.4.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.5/Aethermate-3.4.5.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.5/Aethermate-3.4.5.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796717867,
-    "Changelog": "修复切换人物资料后游戏聊天旁输入条无法发送，以及新对话、导入时误清其他会话草稿的问题。\n补齐切换资料后图片、编辑与见面面板的状态隔离。\n完善旧记录恢复：冲突按会话处理，可先备份当前版本再恢复旧版本，保留原件和独立分支。\n修复界面状态变化导致已恢复记录被误判为新冲突的问题。"
+    "LastUpdate": 1796734469,
+    "Changelog": "修复旧消息编号格式导致旧记录恢复报错的问题，兼容私聊、通讯贝及成员亲历。\n完善逐段恢复与错误定位，异常会话保留原件，其余记录可继续恢复。\n保留原有备份、人物隔离及新对话边界。"
   }
 ]
