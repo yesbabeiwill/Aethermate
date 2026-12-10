@@ -4,7 +4,7 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.4.6.0",
+    "AssemblyVersion": "3.4.7.0",
     "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.6/Aethermate-3.4.6.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.6/Aethermate-3.4.6.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.7/Aethermate-3.4.7.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.7/Aethermate-3.4.7.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796739312,
-    "Changelog": "修复多人会面或选择其他角色时无法读取指定角色记忆整理资料的问题。\n完善旧记录归属提示，可从保留原件重新恢复到正确人物模板。\n修复同场景恢复被误拦截及旧记录缺少日期时无法整理的问题，保留当前版本备份与各人物隔离。"
+    "LastUpdate": 1796902580,
+    "Changelog": "修复手机同步时较早聊天与多人会面记录无法查看的问题，支持分段查看完整历史，原始记录保留。\n完善账户认证失效后的重新授权入口，重新授权成功后可继续使用，不用清除本机记录。"
   }
 ]
