@@ -4,8 +4,8 @@
     "Name": "以太同行",
     "InternalName": "Aethermate",
     "RepoUrl": "https://github.com/yesbabeiwill/Aethermate",
-    "AssemblyVersion": "3.4.7.0",
-    "Description": "在游戏内使用自定义模型接口聊天，支持流式回复、重新生成和本地聊天记录。",
+    "AssemblyVersion": "3.4.8.0",
+    "Description": "在游戏内聊天，支持分开发送与回应、流式回复、重新回应和本地聊天记录。",
     "Punchline": "游戏内模型聊天工具。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -15,10 +15,10 @@
       "llm"
     ],
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.7/Aethermate-3.4.7.zip",
-    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.7/Aethermate-3.4.7.zip",
+    "DownloadLinkInstall": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.8/Aethermate-3.4.8.zip",
+    "DownloadLinkUpdate": "https://github.com/yesbabeiwill/Aethermate/releases/download/v3.4.8/Aethermate-3.4.8.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796902580,
-    "Changelog": "修复手机同步时较早聊天与多人会面记录无法查看的问题，支持分段查看完整历史，原始记录保留。\n完善账户认证失效后的重新授权入口，重新授权成功后可继续使用，不用清除本机记录。"
+    "LastUpdate": 1797018325,
+    "Changelog": "新增分开发送与回应：默认开启，可连续发送多条，再点击“回应”让角色统一回复；也可在设置中关闭。\n主窗口和专用输入条均可使用，未发送的草稿会保留。\n修复失败或取消后的待回应状态；多人对话只补尚未完成的角色，已成功回复保留。\n统一“回应／重新回应”的操作提示。"
   }
 ]
